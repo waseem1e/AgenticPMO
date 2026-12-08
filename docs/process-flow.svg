@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" width="760" height="900" font-family="Arial, Helvetica, sans-serif" font-size="12" role="img" aria-label="AgenticPMO user flow">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect width="760" height="900" fill="#ffffff"/>
+<text x="24" y="26" fill="#1f2937" font-size="15" font-weight="600">AgenticPMO user flow, per project</text>
+<rect x="40" y="44" width="320" height="52" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="52" y="64" fill="#1f2937">1. Setup once: upload plan (becomes baseline),</text>
+<text x="52" y="82" fill="#1f2937">risk register, project brief, budget</text>
+<rect x="40" y="122" width="320" height="40" rx="6" fill="#ffffff" stroke="#1565c0" stroke-width="1.5"/>
+<text x="52" y="146" fill="#1f2937">2. Save in Supabase under a unique Project ID</text>
+<rect x="40" y="188" width="320" height="40" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="52" y="212" fill="#1f2937">3. Upload updated plan (weekly or monthly)</text>
+<rect x="40" y="254" width="320" height="52" rx="6" fill="#ffffff" stroke="#1565c0" stroke-width="1.5"/>
+<text x="52" y="274" fill="#1f2937">4. Validate file: template, no merged cells,</text>
+<text x="52" y="292" fill="#1f2937">task IDs kept, not a duplicate</text>
+<rect x="420" y="254" width="300" height="52" rx="6" fill="#ffffff" stroke="#c62828" stroke-width="1.5"/>
+<text x="432" y="274" fill="#1f2937">Invalid: bounce back to user</text>
+<text x="432" y="292" fill="#1f2937">with the list of errors, nothing saved</text>
+<rect x="40" y="332" width="320" height="64" rx="6" fill="#ffffff" stroke="#1565c0" stroke-width="1.5"/>
+<text x="52" y="352" fill="#1f2937">5. Save new version. Compare task list to</text>
+<text x="52" y="370" fill="#1f2937">previous: flag missing tasks and new tasks</text>
+<text x="52" y="388" fill="#1f2937">(new tasks may move the timeline)</text>
+<rect x="40" y="422" width="320" height="64" rx="6" fill="#ffffff" stroke="#1565c0" stroke-width="1.5"/>
+<text x="52" y="442" fill="#1f2937">6. n8n calculates Time and Resource variance</text>
+<text x="52" y="460" fill="#1f2937">vs baseline and vs previous version,</text>
+<text x="52" y="478" fill="#1f2937">including critical path and hours</text>
+<rect x="40" y="512" width="320" height="52" rx="6" fill="#ffffff" stroke="#1565c0" stroke-width="1.5"/>
+<text x="52" y="532" fill="#1f2937">7. Cost effect = hours x hourly rate.</text>
+<text x="52" y="550" fill="#1f2937">Set variance RAG and project RAG</text>
+<rect x="40" y="590" width="320" height="52" rx="6" fill="#ffffff" stroke="#ef6c00" stroke-width="1.5"/>
+<text x="52" y="610" fill="#1f2937">8. Risk view always updated: risks linked to</text>
+<text x="52" y="628" fill="#1f2937">tasks, flag current and upcoming risks</text>
+<rect x="420" y="332" width="300" height="94" rx="6" fill="#ffffff" stroke="#6a1b9a" stroke-width="1.5"/>
+<text x="432" y="352" fill="#1f2937" font-weight="600">Dashboard (first screen)</text>
+<text x="432" y="372" fill="#1f2937">List of all projects with R/Y/G,</text>
+<text x="432" y="390" fill="#1f2937">3-line graph, risks, update missing</text>
+<text x="432" y="408" fill="#1f2937">for date, monthly roll-up for SteerCo</text>
+<rect x="420" y="650" width="300" height="112" rx="6" fill="#ffffff" stroke="#ef6c00" stroke-width="1.5"/>
+<text x="432" y="670" fill="#1f2937" font-weight="600">9. Three recovery options</text>
+<text x="432" y="690" fill="#1f2937">Levers: resources, time, scope cut or defer</text>
+<text x="432" y="708" fill="#1f2937">n8n scores each vs baseline; LLM explains</text>
+<text x="432" y="726" fill="#1f2937">User picks one; it is saved as recovery plan</text>
+<text x="432" y="744" fill="#1f2937">and checked in the next upload</text>
+<rect x="420" y="790" width="300" height="64" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="432" y="810" fill="#1f2937">10. LLM drafts lessons learnt (editable)</text>
+<text x="432" y="828" fill="#1f2937">User approves, saved to DB, fed to future options</text>
+<text x="432" y="846" fill="#6b7280">Force-finish needs a written reason, saved</text>
+<path d="M200 668 L330 706 L200 744 L70 706 z" fill="#ffffff" stroke="#1565c0" stroke-width="1.5"/>
+<text x="200" y="702" fill="#1f2937" text-anchor="middle">Variance Yellow</text>
+<text x="200" y="720" fill="#1f2937" text-anchor="middle">or Red?</text>
+<path d="M200 786 L330 820 L200 854 L70 820 z" fill="#ffffff" stroke="#1565c0" stroke-width="1.5"/>
+<text x="200" y="816" fill="#1f2937" text-anchor="middle">All tasks Complete</text>
+<text x="200" y="834" fill="#1f2937" text-anchor="middle">or force-finish?</text>
+<path d="M200 96 L200 122" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M200 162 L200 188" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M200 228 L200 254" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M200 306 L200 332" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M360 280 L420 280" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M200 396 L200 422" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M200 486 L200 512" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M200 564 L200 590" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M200 642 L200 668" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M360 380 L420 380" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M330 706 L420 706" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M570 762 L570 774 L200 774 L200 786" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M200 744 L200 786" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M330 820 L420 820" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M70 820 L20 820 L20 208 L40 208" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="372" y="700" fill="#6b7280">Yes</text>
+<text x="206" y="764" fill="#6b7280">No</text>
+<text x="372" y="814" fill="#6b7280">Yes</text>
+<text x="26" y="812" fill="#6b7280">No: wait for next period</text>
+<text x="366" y="272" fill="#6b7280">Fail</text>
+</svg>
